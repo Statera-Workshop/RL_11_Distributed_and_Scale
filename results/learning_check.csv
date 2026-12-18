@@ -1,0 +1,17 @@
+name,seed,episodes,initial,final,solved,normalized,bc_normalized,verdict,basis,wall_sec
+Agent57_MountainCar,1,873,-197.759,-114.42,False,,,learns,gain +83.34,1278.6
+Ape_X_MountainCar,1,629,-200.0,-191.8,False,,,needs tuning (2027),gain +8.20,395.9
+Ape_X_MountainCarContinuous,1,72,-7.364,-9.619,False,,,needs tuning (2027),gain -2.26,258.8
+APPO_HalfCheetah,1,248,-220.787,277.346,False,,,learns,gain +498.13,457.5
+APPO_MountainCarContinuous,1,120,-29.638,-18.837,False,,,learns,gain +10.80,217.8
+DD_PPO_HalfCheetah,1,247,-220.376,530.353,False,,,learns,gain +750.73,617.2
+DD_PPO_MountainCarContinuous,1,121,-28.956,-15.064,False,,,learns,gain +13.89,302.3
+DPPO_HalfCheetah,1,248,-251.742,532.796,False,,,learns,gain +784.54,610.9
+DPPO_MountainCarContinuous,1,120,-28.94,-15.987,False,,,learns,gain +12.95,300.0
+GORILA_MountainCar,1,624,-200.0,-200.0,False,,,needs tuning (2027),gain +0.00,146.4
+IMPALA_MountainCar,1,624,-200.0,-200.0,False,,,needs tuning (2027),gain +0.00,216.6
+IMPALA_MountainCarContinuous,1,126,-29.784,-11.407,False,,,learns,gain +18.38,212.7
+NGU_MountainCar,1,799,-199.367,-122.13,False,,,learns,gain +77.24,1112.8
+QT_Opt_MountainCarContinuous,1,72,-12.164,-4.19,False,,,learns,gain +7.97,145.8
+SEED_RL_MountainCar,1,624,-200.0,-200.0,False,,,needs tuning (2027),gain +0.00,215.6
+SEED_RL_MountainCarContinuous,1,136,-29.646,-25.076,False,,,learns,gain +4.57,210.9
