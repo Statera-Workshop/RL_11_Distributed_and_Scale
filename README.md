@@ -25,7 +25,26 @@ Model information in this README is generated from the working-group model list 
 
 ## Results (report seeds 10-14)
 
-No report-seed (10-14) results yet. The test procedure is in WG-RL-13 docs/PROCESS.md.
+| Run | Seeds | Solved | Mean solved episode | Final 100-episode mean | Other metrics (mean) |
+|---|---|---|---|---|---|
+| APPO_HalfCheetah | 5 | 0/5 | - | 1369.468 | - |
+| APPO_MountainCarContinuous | 5 | 0/5 | - | -1.074 | - |
+| Agent57_MountainCar | 5 | 1/5 | 1548 | -156.080 | - |
+| Ape_X_MountainCar | 5 | 3/5 | 2581 | -113.004 | - |
+| Ape_X_MountainCarContinuous | 5 | 0/5 | - | -11.445 | - |
+| DD_PPO_HalfCheetah | 5 | 0/5 | - | 2228.965 | - |
+| DD_PPO_MountainCarContinuous | 5 | 3/5 | 844 | 56.110 | - |
+| DPPO_HalfCheetah | 5 | 0/5 | - | 1821.776 | - |
+| DPPO_MountainCarContinuous | 5 | 2/5 | 1013 | 37.192 | - |
+| GORILA_MountainCar | 5 | 0/5 | - | -161.398 | - |
+| IMPALA_MountainCar | 5 | 0/5 | - | -200.000 | - |
+| IMPALA_MountainCarContinuous | 5 | 0/5 | - | -60.627 | - |
+| NGU_MountainCar | 5 | 1/5 | 1327 | -158.008 | - |
+| QT_Opt_MountainCarContinuous | 5 | 0/5 | - | -3.331 | - |
+| SEED_RL_MountainCar | 5 | 0/5 | - | -200.000 | - |
+| SEED_RL_MountainCarContinuous | 5 | 0/5 | - | -33.206 | - |
+
+Source: results/summary.csv; curves: results/curves/
 
 ## Learning check (1 seed, about 25% of the full budget)
 
